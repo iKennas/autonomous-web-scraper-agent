@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+playwright-report/
+test-results/
+*.json
+!.github/**
+dist/
+.pytest_cache/

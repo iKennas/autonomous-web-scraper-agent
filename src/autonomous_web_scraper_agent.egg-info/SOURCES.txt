@@ -1,0 +1,15 @@
+LICENSE
+README.md
+pyproject.toml
+src/agent/__init__.py
+src/agent/browser.py
+src/agent/cli.py
+src/agent/graph.py
+src/agent/planner.py
+src/autonomous_web_scraper_agent.egg-info/PKG-INFO
+src/autonomous_web_scraper_agent.egg-info/SOURCES.txt
+src/autonomous_web_scraper_agent.egg-info/dependency_links.txt
+src/autonomous_web_scraper_agent.egg-info/entry_points.txt
+src/autonomous_web_scraper_agent.egg-info/requires.txt
+src/autonomous_web_scraper_agent.egg-info/top_level.txt
+tests/test_planner.py
